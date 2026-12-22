@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>译腔清道夫 - 双语翻译润色助手</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧹 译腔清道夫</h1>
+            <p>专为翻译学习者打造：检测翻译腔 · 提供双语对照 · 智能润色</p>
+        </header>
+
+        <main>
+            <div class="input-panel">
+                <label for="sourceText">原文（支持中/英）：</label>
+                <textarea id="sourceText" placeholder="输入需要翻译或润色的文本..."></textarea>
+                <div class="controls">
+                    <select id="direction">
+                        <option value="zh-en">中译英</option>
+                        <option value="en-zh">英译中</option>
+                    </select>
+                    <button id="translateBtn">开始翻译与检测</button>
+                </div>
+            </div>
+
+            <div class="output-panel" id="outputPanel" style="display: none;">
+                <div class="card">
+                    <h2>🌐 翻译结果（双语对照）</h2>
+                    <p id="translatedText"></p>
+                </div>
+                <div class="card">
+                    <h2>🔍 翻译腔检测与润色建议</h2>
+                    <ul id="suggestionsList"></ul>
+                </div>
+                <div class="card">
+                    <h2>✨ 润色后版本</h2>
+                    <p id="polishedText"></p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>© 2024 翻译专业小项目 | 发布在 GitHub Pages</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
